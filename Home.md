@@ -1,1 +1,1 @@
-Welcome to the drasyl wiki!
+You can find our documantation [here](https://docs.drasyl.org).
