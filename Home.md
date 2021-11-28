@@ -1,1 +1,1 @@
-You can find our documantation [here](https://docs.drasyl.org).
+You can find our documantation [here](https://docs.drasyl.org) and our JavaDoc [here](https://api.drasyl.org/).
